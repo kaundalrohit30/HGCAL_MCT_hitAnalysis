@@ -1,0 +1,3 @@
+*.root
+dataFiles/
+__pycache__/
