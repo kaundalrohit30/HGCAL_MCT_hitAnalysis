@@ -19,8 +19,8 @@ process.maxEvents = cms.untracked.PSet(
 )
 
 
-process.load("testHGCalV19nO_zmReco_cff")
-#process.load("testHGCalV19nO_zmXML_cfi")
+process.load("testHGCalV19nO_zmReco_cff") #Geometry file for old geometry
+#process.load("testHGCalV19nO_zm2Reco_cff") #Geometry file for new geometry (1 more cassette added, layer 25 and 26)
 process.load('Configuration.StandardSequences.Services_cff')
 
 process.load('FWCore.MessageService.MessageLogger_cfi')
