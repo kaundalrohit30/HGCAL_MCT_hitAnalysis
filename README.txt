@@ -1,3 +1,5 @@
+#Geometry files used in the config script (HGCAL_MCT_hitAnalysis/hitAnalysis_*/python directory) are taken from Vadim's area. 
+
 In the python config file of both the analyzers (hitAnalysis_Reco, hitAnalysis_Sim):
 change the input file i.e Step1*.root for SimHit analyzer and Step3*.root for RecHit analyzer
 
