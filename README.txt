@@ -12,6 +12,8 @@ from HGCAL_MCT_hitAnalysis/hitAnalysis_Reco/python run: cmsRun hits_Reco_cfg.py 
 
 from HGCAL_MCT_hitAnalysis/hitAnalysis_Digi/python run: cmsRun hitDigi_cfg.py for Digis
 
+from HGCAL_MCT_hitAnalysis/hitAnalysis_Digi_test/python run: cmsRun hitDigi_test_cfg.py for Digis, wafer(Cell) index, waferOccupancy histos etc. 
+
 it will generate a root file:> which have (x,y,z)--> hit info, detID, energy, digis
 
 #
