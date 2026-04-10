@@ -1,0 +1,31 @@
+<use name="SimGeneral/HepPDTRecord"/>
+<use name="clhep"/>
+<use name="hepmc"/>
+<use name="heppdt"/>
+<use name="boost"/>
+<use name="FWCore/Framework"/>
+<use name="FWCore/ParameterSet"/>
+<use name="FWCore/ParameterSetReader"/>
+<use name="FWCore/Utilities"/>
+<use name="FWCore/ServiceRegistry"/>
+
+<use name="CommonTools/UtilAlgos"/>
+
+<!-- <use name="DataFormats/HGCRecHit"/> -->
+<use name="DataFormats/ForwardDetId"/>
+
+<use name="Geometry/HGCalGeometry"/>
+<use name="Geometry/Records"/>
+<use name="Geometry/HGCalCommonData"/>
+
+<use name="DataFormats/HGCalDigi"/>
+<use name="Geometry/CaloGeometry"/>
+
+<use name="SimCalorimetry/HGCalSimProducers"/>
+<use name="SimCalorimetry/HGCalSimAlgos"/>
+<use name="SimDataFormats/CaloHit"/>
+
+<use name="root"/>
+<use name="rootcore"/>
+
+<flags EDM_PLUGIN="1"/>

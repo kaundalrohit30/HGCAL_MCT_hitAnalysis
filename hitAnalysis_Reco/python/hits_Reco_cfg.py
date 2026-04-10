@@ -5,13 +5,13 @@ process = cms.Process("HGC")
 # Input file
 process.source = cms.Source("PoolSource",
     fileNames = cms.untracked.vstring(
-        'file:step3DDDV19nO_zmcosmic.root'
+        'file:/eos/user/r/rkaundal/Rohit/HGCAL_git_nw/CMSSW_15_1_0_pre6/test/cass3.0/dataFiles/newGeom_1000Evts/step3DDDV19nO_zm2cosmic.root'
     )
 )
 
 process.TFileService = cms.Service(
     "TFileService",
-    fileName = cms.string("output_MCT_hits_Reco.root")
+    fileName = cms.string("output_MCT_hits_nwGeom_1000Evts.root")
 )
 
 process.maxEvents = cms.untracked.PSet(
@@ -19,8 +19,8 @@ process.maxEvents = cms.untracked.PSet(
 )
 
 
-process.load("testHGCalV19nO_zmReco_cff") #Geometry file for old geometry
-#process.load("testHGCalV19nO_zm2Reco_cff") #Geometry file for new geometry (1 more cassette added, layer 25 and 26)
+#process.load("testHGCalV19nO_zmReco_cff") #Geometry file for old geometry
+process.load("testHGCalV19nO_zm2Reco_cff") #Geometry file for new geometry (1 more cassette added, layer 25 and 26)
 process.load('Configuration.StandardSequences.Services_cff')
 
 process.load('FWCore.MessageService.MessageLogger_cfi')
